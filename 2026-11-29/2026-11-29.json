@@ -1,149 +1,122 @@
 {
-  "hero_headline": "AI 深入科学发现与数据交易，全球市场分化加剧",
-  "daily_overview": "技术领域，OpenAI 披露 GPT-6 在蛋白质设计上展现出内在能力，编码数据交易市场快速膨胀，Agent 技能框架与基准测试密集涌现。财经方面，韩国股市年内 116% 涨幅后急速回落，中国 CreditEase 财富管理崩塌，俄罗斯富豪隐秘持股 Tether 曝光，英国就业与养老金部门遭网络攻击。时政层面，台湾九合一选举国民党守住台北新北、民进党夺下台中，以色列内塔尼亚胡在压力下提出联合政府方案，伊朗与霍尔木兹海峡局势持续紧张。整体看，AI 正从模型竞赛转向数据、工具与科研落地，而资本与地缘风险同步升温。",
+  "hero_headline": "GPT-6突破蛋白质设计，亚太政经与中东局势迎深度重组",
+  "daily_overview": "科技领域，前沿大模型正在向底层生物科研加速渗透，同时智能体框架与红队安全生态迎来实用化爆发；财经方面，亚洲资本市场分化明显，韩国股市年内上演罕见巨幅震荡，中国则加快推进全国绿电实时交易体系建设；时政方面，台湾「九合一」选举揭晓牵动各方政治板块重塑，以色列内阁谈判出现轮流执政博弈，全球AI算力基础设施的急速扩张亦在欧洲面临严峻环保审查挑战。",
   "tech_briefs": [
     {
-      "title": "GPT-6 展示内在蛋白质设计能力",
+      "title": "OpenAI展示GPT-6自主设计蛋白质分子结构能力",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "source": "OpenAI News",
-      "summary": "OpenAI 称 GPT-6 可借助推理与代码设计蛋白质结构与序列，实验室测试在五个靶点上发现结合证据，显示通用模型向科研工具延伸。",
-      "importance": 9
+      "summary": "OpenAI展示GPT-6利用推理与代码设计蛋白质结构，实验室测试证实其在五个靶点上展现出有效结合能力，标志模型正在向深度自然科学研究领域延伸。",
+      "importance": 10
     },
     {
-      "title": "编码数据交易市场快速膨胀",
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-      "source": "Latent Space",
-      "summary": "前沿实验室正以独占或非独占方式购买编码训练数据，价格随独家性浮动，数据供应链成为模型竞争的新焦点。（多家报道）",
+      "title": "Claude-BugHunter开源红队自动化安全套件",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "GitHub Trending",
+      "summary": "该项目为Claude Code封装了85项漏洞挖掘技能与数百种披露报告模式，专为外部红队测试与自动化渗透设计，大幅降低了安全审计与身份风险排查的实施门槛。",
       "importance": 8
     },
     {
-      "title": "Claude-BugHunter：85 项漏洞挖掘技能包",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "title": "CLI-Anything推进传统软件实现智能体原生化",
+      "url": "https://github.com/HKUDS/CLI-Anything",
       "source": "GitHub Trending",
-      "summary": "面向外部红队与漏洞挖掘的 Claude Code 技能合集，含 85 项技能、16 个斜杠命令与 681 条已披露报告模式，覆盖 24 类核心漏洞，降低安全测试上手门槛。",
+      "summary": "该项目致力于将异构GUI软件转换为AI智能体可直接调用的命令行接口，解决当前多平台Agent执行长程复杂任务时缺乏统一操作接口的底层瓶颈。",
+      "importance": 8
+    },
+    {
+      "title": "前沿模型竞赛催生代码与专项训练数据交易热潮",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "source": "Latent Space",
+      "summary": "伴随模型能力进阶，顶尖AI实验室对高质量代码和排他性专业数据的需求激增，驱动底层数据供应链形成梯次定价与独家版权博弈的新市场生态。（多家报道）",
       "importance": 7
-    },
-    {
-      "title": "OS-Omni：跨平台长流程电脑智能体基准",
-      "url": "https://huggingface.co/papers/2611.34232",
-      "source": "HuggingFace Trending Papers",
-      "summary": "新基准要求电脑使用智能体在网页、移动与桌面环境完成真实长流程任务，弥补以往只测孤立 GUI 操作的不足。",
-      "importance": 6
-    },
-    {
-      "title": "研究：编码智能体视觉推理强于视频模型",
-      "url": "https://huggingface.co/papers/2611.34813",
-      "source": "HuggingFace Trending Papers",
-      "summary": "论文以「用代码解决视觉问题」为路径，发现编码智能体在视觉推理任务上表现优于视频生成模型，为多模态推理提供新思路。",
-      "importance": 6
     }
   ],
   "finance_briefs": [
     {
-      "title": "韩国股市 116% 涨幅后急剧回落",
+      "title": "中国启动全国绿电实时交易市场化机制改革",
+      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "summary": "中国正建立全国性风电与光伏实时电力现货交易机制，期望依靠高频价格信号提升可再生能源跨区调度效率，加速替代火电并削减煤炭消费总量。",
+      "importance": 9
+    },
+    {
+      "title": "韩国股市一年内上演116%狂飙后的惨烈回撤",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
       "source": "Bloomberg Markets",
-      "summary": "Kospi 指数 2026 年内一度飙升 116%，随后大幅回撤，年内暴涨暴跌幅度在全球基准指数中罕见。",
+      "summary": "韩国Kospi指数在经历了年内最高116%的暴涨后遭遇空前抛售崩跌，创下全球资本市场极为罕见的宽幅剧震，暴露了杠杆交易与散户动量追高的脆弱性。",
       "importance": 8
     },
     {
-      "title": "英国就业与养老金部门遭网络攻击",
-      "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "summary": "英国就业与养老金部表示正调查一起网络攻击，已下线大部分在线服务，事件对公共服务的影响尚待评估。",
-      "importance": 8
-    },
-    {
-      "title": "中国最受信任财富管理机构崩塌",
+      "title": "宜信财富陷入流动性危机折射财富管理行业转型",
       "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
       "source": "The Economist Finance",
-      "summary": "《经济学人》聚焦 CreditEase 的硬着陆，剖析这家曾被视作中国最可信财富管理机构的兴衰与行业警示。",
+      "summary": "曾被高净值群体广泛信赖的宜信出现硬着陆危机，标志着以刚兑与高收益非标资产为支撑的旧财富管理模式在全球宏观与合规严监管下走向终结。",
       "importance": 7
     },
     {
-      "title": "俄罗斯富豪隐秘持股 Tether 曝光",
-      "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+      "title": "英国就业与养老金部遭受网络攻击关停线上服务",
+      "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "summary": "FT 调查披露，低调风投人 Vitaly Bezrodnykh 是私人加密巨头 Tether 的早期投资者，其持股此前未被公开。",
+      "summary": "英国重要民生部门DWP突遭网络攻击，官方被迫切断大部分在线政务服务进行安全溯源，关键公共基础设施防护的系统性软肋再次显现。",
       "importance": 7
-    },
-    {
-      "title": "亚洲 AI 押注英伟达后面临变数",
-      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "summary": "黄仁勋意外回归英伟达 CEO 后，亚洲股市经历剧烈波动，市场重新评估区域 AI 产业链的持仓风险。",
-      "importance": 6
     }
   ],
   "politics_briefs": [
     {
-      "title": "台湾九合一选举：国民党守双北，民进党夺台中",
+      "title": "台湾「九合一」选举落幕重塑地方政治版图",
       "url": "https://www.dw.com/zh/台灣「九合一」選舉分析：沈伯洋「洋流」為何仍不敵蔣萬安？/a-80086919?maca=chi-rss-chi-all-1127-rdf",
       "source": "DW 中文",
-      "summary": "台湾九合一选举结果出炉，国民党守住台北与新北，民进党爆冷拿下台中并跨越浊水溪，地方版图变化将影响 2028 总统大选布局。（多家报道）",
+      "summary": "台湾地方公职人员选举结果明朗，国民党守住台北、新北等传统重镇，民进党则在部分关键县市实现突破，地方权力重组直接影响2028大选前期筹码。（多家报道）",
       "importance": 9
     },
     {
-      "title": "内塔尼亚胡提议联合政府让对手先任总理",
+      "title": "内塔尼亚胡面临逼宫提议与政敌轮流执政",
       "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
       "source": "NYT World",
-      "summary": "面临压力的以色列总理内塔尼亚胡表示，若与试图取代他的 Gadi Eisenkot 组建联合政府，愿让对方先出任总理。",
+      "summary": "面临严峻的下台压力与反对派组阁动向，以色列总理内塔尼亚胡提议与对手埃森科特组建联合内阁并让渡首任总理职位，政局博弈进入高度不确定期。（多家报道）",
       "importance": 8
     },
     {
-      "title": "阿根廷阻止福克兰群岛石油钻探请求被驳回",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "title": "谷歌因环保法律纠纷暂停比利时数据中心施工",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "summary": "联合国相关法院驳回阿根廷阻止福克兰群岛近海油气勘探的请求，英以合资企业将启动勘探，阿根廷主权主张再遇挫。（多家报道）",
-      "importance": 7
+      "summary": "因遭遇当地环保争议与行政违法指控，谷歌叫停了位于比利时的新建AI数据中心工程，反映出全球AI基础设施扩张与区域能源环保诉求间的剧烈冲突。",
+      "importance": 8
     }
   ],
-  "editor_note": "本期主线是 AI 从模型转向数据与科研落地，而资本市场的暴涨暴跌与地缘摩擦提醒读者：技术热度与风险定价正在同步加速。",
+  "editor_note": "技术边界的迅速外延正遭遇实体资源与治理监管的双重校准，资本与地缘震荡提示各方审慎审视基本面。",
   "keywords": [
     "GPT-6",
     "蛋白质设计",
-    "编码数据交易",
-    "韩国股市",
-    "网络攻击",
-    "台湾九合一",
-    "霍尔木兹海峡",
-    "Tether"
+    "绿电交易",
+    "Kospi崩盘",
+    "九合一选举",
+    "内塔尼亚胡",
+    "AI数据中心"
   ],
   "trading": {
-    "market_overview": "美股技术面呈分化态势：SPY 1 日 +1.62% 但现价 728.32 低于 SMA20 的 738.28 与 SMA50 的 757.20，RSI14 仅 45、MACD -11.99 在信号下方，指数层面仍属中性偏弱；QQQ 1 日 +2.69% 却低于 SMA50 的 705.73，RSI44，反弹未改均线压制。个股层面 AAPL RSI60.2 且 MACD 金叉、逼近 52 周高，TSLA 单日 +5.22% 触发金叉，而 NVDA 出现 SMA50 下穿 SMA200 的死叉、空头排列，强弱分化明显。加密板块整体承压，总市值 2.06 万亿美元 24 小时 -3.7%，恐惧贪婪指数 11 处极度恐慌，BTC 主导率 57.7%、ETH 9.7%；BTC RSI25.7、ETH RSI27 双双超卖，SOL RSI32.1，均远低于各自 SMA50 与 SMA200，属极端回撤后的超卖状态。中概股分化：BABA 1 日 +3.96%、5 日 +7.65% 但仍空头排列；PDD RSI65.6 偏强、立于 SMA20/50 上方；京东 5 日 +6.67%；腾讯 RSI35.8、空头排列。商品外汇方面，黄金 3668.5 虽 1 日 +3.75%，却低于 SMA20 的 3851.79 与 SMA200 的 4415.68 且空头排列；原油 RSI39.2 中性偏弱；USDCNY 6.64 RSI30.5、MACD 死叉并逼近 52 周低。宏观端 VIX 5 日 -33.66% 回落至 23.81，DXY 104.04 RSI64.6 且多头排列、贴近 52 周高，10Y 收益率 4.94 处 MACD 死叉。",
+    "market_overview": "美股市场主要指数呈现超跌反弹，SPY（728.32）与 QQQ（650.99）单日分别上涨 1.62% 与 2.69%，但价格仍被压制在 SMA20 与 SMA50 下方，VIX 单日下挫 11.16% 至 23.81 缓和了波动率压迫。加密资产深陷弱势震荡，加密恐慌贪婪指数降至 11（极度恐慌），总市值收窄至 2.06T 美元（24小时下跌 3.66%），BTC 与 ETH 的 RSI14 分别为 25.8 与 27.1，处于深度超卖状态并出现指标金叉修正。中概股录得普涨，BABA（+3.96%）与 JD（+3.68%）虽有动能修复，但 0700.HK 等多标的仍受制于 SMA200 空头排列。商品与外汇领域，黄金期货（3668.5）日内反弹 3.75% 但长周期均线承压，美元指数报 104.04 维持多头排列且距 52 周高点仅 -0.47%，宏观流动性技术环境依然紧绷。",
     "watchlist": [
-      {
-        "symbol": "BTC-USD",
-        "display_name": "比特币 (BTC-USD)",
-        "stance": "偏下行",
-        "rationale": "现价 59119 美元，已低于 SMA20 的 64372、SMA50 的 73774 与 SMA200 的 71704，价格在三条均线下方。RSI14 降至 25.7 进入超卖区，MACD 柱状约 +88.68 维持负轴金叉形态，属深度回撤后的超卖修复状态。距 52 周高 -39.59%，5 日跌幅 -3.42%。"
-      },
-      {
-        "symbol": "TSLA",
-        "display_name": "特斯拉 (TSLA)",
-        "stance": "偏上行",
-        "rationale": "现价 400 美元，1 日 +5.22%、5 日 +6.83%，位于 SMA20 的 381.98、SMA50 的 377.84 与 SMA200 的 381 之上。RSI14 为 56.4 处中性偏强，MACD 1.4508 高于信号 0.7927，已形成金叉且柱值为正，短期动量向上，距 52 周高仍 -19.81%。"
-      },
       {
         "symbol": "AAPL",
         "display_name": "苹果 (AAPL)",
         "stance": "偏上行",
-        "rationale": "现价 358.54 美元，1 日 +0.83%、5 日 +2.67%，高于 SMA20 的 349.15、SMA50 的 343.48 与 SMA200 的 304.82，呈多头排列。RSI14 为 60.2 中性偏强未超买，MACD 3.3647 高于信号 3.151，触发金叉。距 52 周高仅 -0.63%，接近年内高位。"
+        "rationale": "现价 358.54 站稳各均线上方，SMA20 (349.15) > SMA50 (343.48) > SMA200 (304.82) 呈现标准多头排列。MACD 处于正值区间（3.3647 高于信号线 3.151 维持金叉），RSI14 读数 60.2 处于良性扩张区，距离 52 周高点仅差 -0.63%，技术面偏上行。"
       },
       {
         "symbol": "NVDA",
         "display_name": "英伟达 (NVDA)",
         "stance": "偏下行",
-        "rationale": "现价 150.49 美元，低于 SMA20 的 169.32、SMA50 的 202.28 与 SMA200 的 202.68，且 SMA50 下穿 SMA200 形成死叉、呈空头排列。RSI14 为 38.1，MACD -16.3594 略低于信号 -16.2677 仍为绿柱状态，距 52 周高 -38.16%，趋势指标整体偏弱。"
+        "rationale": "现价 150.49 持续运行于各均线下方，SMA50 (202.28) 下穿 SMA200 (202.68) 触发死叉，整体呈空头排列。MACD 为 -16.3594 弱于信号线 -16.2677，RSI14 报 38.1 处于偏弱水平，距离 52 周高点回撤达 -38.16%，上方均线压制显著，技术面偏下行。"
       },
       {
-        "symbol": "^VIX",
-        "display_name": "VIX 恐慌指数",
+        "symbol": "BTC-USD",
+        "display_name": "比特币 (BTC-USD)",
         "stance": "中性",
-        "rationale": "现价 23.81，1 日 -11.16%、5 日 -33.66%，快速回落至 SMA20 的 23.82 附近。RSI14 为 51 居中，MACD 2.2957 与信号 2.2901 近乎持平。SMA50 上穿 SMA200 呈多头排列，但现价自 52 周低反弹 77.95%，属高波动后的回归中性状态。"
+        "rationale": "现价 59204.43 显著偏离 SMA20 (64376.47) 与 SMA50 (73775.51)，均线系统向下压制。然而技术指标呈现超卖修复迹象：RSI14 降至 25.8 进入超卖区，MACD (-4334.79) 向上穿越信号线 (-4428.92) 形成低位金叉，短期反弹动能与中长期空头形成博弈，状态定为中性。"
       }
     ],
-    "risk_caveat": "以上均为基于公开行情数据计算出的技术指标读数与走势形态复述，不构成任何投资建议；过去走势不代表未来表现，指标亦可能失效；本报告仅供技术指标解读参考。",
+    "risk_caveat": "本报告基于公开技术指标客观生成，仅供技术指标解读参考，不构成任何投资建议。指标读数具备滞后性，过去走势不代表未来表现，请严格防范市场波动风险。",
     "tickers": [
       {
         "symbol": "SPY",
@@ -373,18 +346,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 59119.21,
-        "pct1Day": -1.248048077909977,
-        "pct5Day": -3.4173186338338493,
-        "pct52WeekHigh": -39.58834301036372,
-        "pct52WeekLow": 7.197960542427478,
-        "sma20": 64372.209375,
-        "sma50": 73773.8053125,
-        "sma200": 71704.1368359375,
-        "rsi14": 25.68164749257808,
-        "macd": -4341.592763818684,
-        "macdSignal": -4430.275842081216,
-        "macdHistogram": 88.68307826253204,
+        "currentPrice": 59204.43,
+        "pct1Day": -1.1056977091753366,
+        "pct5Day": -3.278095256085317,
+        "pct52WeekHigh": -39.501259955487704,
+        "pct52WeekLow": 7.352485783840986,
+        "sma20": 64376.4703125,
+        "sma50": 73775.5096875,
+        "sma200": 71704.5629296875,
+        "rsi14": 25.81967149621879,
+        "macd": -4334.794686895606,
+        "macdSignal": -4428.9162266966005,
+        "macdHistogram": 94.12153980099447,
         "trend": "neutral",
         "rsiState": "oversold",
         "signals": [
@@ -405,18 +378,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 1638.35,
-        "pct1Day": -1.368579926767368,
-        "pct5Day": -4.125655497463736,
-        "pct52WeekHigh": -52.46506232129609,
-        "pct52WeekLow": 8.751662871239052,
-        "sma20": 1802.2984375,
-        "sma50": 2134.017138671875,
-        "sma200": 2103.054635620117,
-        "rsi14": 26.971974821234994,
-        "macd": -146.88971954981093,
-        "macdSignal": -152.71840405788524,
-        "macdHistogram": 5.8286845080743035,
+        "currentPrice": 1641.15,
+        "pct1Day": -1.2000152267917403,
+        "pct5Day": -3.961802740356208,
+        "pct52WeekHigh": -52.38382337632073,
+        "pct52WeekLow": 8.937523435855582,
+        "sma20": 1802.4384399414062,
+        "sma50": 2134.0731396484375,
+        "sma200": 2103.068635864258,
+        "rsi14": 27.104481423097,
+        "macd": -146.66635383132825,
+        "macdSignal": -152.6737309141887,
+        "macdHistogram": 6.007377082860444,
         "trend": "neutral",
         "rsiState": "oversold",
         "signals": [
@@ -437,18 +410,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 70.07,
-        "pct1Day": -2.109905917287801,
-        "pct5Day": -2.655944091224856,
-        "pct52WeekHigh": -52.72440222378152,
-        "pct52WeekLow": 15.981668043814471,
-        "sma20": 74.15845985412598,
-        "sma50": 89.73839248657227,
-        "sma200": 87.63706035614014,
-        "rsi14": 32.1171698185677,
-        "macd": -5.768907748796096,
-        "macdSignal": -6.544800794091522,
-        "macdHistogram": 0.775893045295426,
+        "currentPrice": 70.27,
+        "pct1Day": -1.8304993407708507,
+        "pct5Day": -2.378096065225779,
+        "pct52WeekHigh": -52.58946402547634,
+        "pct52WeekLow": 16.31271319307611,
+        "sma20": 74.16845970153808,
+        "sma50": 89.7423924255371,
+        "sma200": 87.63806034088135,
+        "rsi14": 32.37488167873944,
+        "macd": -5.752953576286757,
+        "macdSignal": -6.541609959589654,
+        "macdHistogram": 0.7886563833028974,
         "trend": "neutral",
         "rsiState": "normal",
         "signals": []
@@ -606,18 +579,18 @@
         "group": "commodity-fx",
         "currency": "CNY",
         "exchangeName": "CCY",
-        "currentPrice": 6.6449,
-        "pct1Day": -0.28661515957193995,
-        "pct5Day": -0.48075551230035907,
-        "pct52WeekHigh": -6.080479427852612,
-        "pct52WeekLow": 0,
-        "sma20": 6.667615032196045,
-        "sma50": 6.682070007324219,
-        "sma200": 6.768278481960297,
-        "rsi14": 30.492847250603674,
-        "macd": -0.00628257599119042,
-        "macdSignal": -0.005603070107729377,
-        "macdHistogram": -0.0006795058834610426,
+        "currentPrice": 6.6541,
+        "pct1Day": -0.14855993819435329,
+        "pct5Day": -0.34296908221310046,
+        "pct52WeekHigh": -5.950445930092864,
+        "pct52WeekLow": 0.13845204592995944,
+        "sma20": 6.668075037002564,
+        "sma50": 6.682254009246826,
+        "sma200": 6.768324482440948,
+        "rsi14": 35.032123789404494,
+        "macd": -0.005548665188767288,
+        "macdSignal": -0.005456287947244751,
+        "macdHistogram": -0.0000923772415225366,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -739,13 +712,13 @@
       "timestamp": "2026-11-29T00:00:00.000Z"
     },
     "crypto_global": {
-      "totalMarketCapUsd": 2059968966500.218,
-      "total24hVolumeUsd": 43870859514.183914,
-      "marketCapChangePct24h": -3.697163911880657,
-      "btcDominance": 57.69666093614823,
-      "ethDominance": 9.71351634855558,
+      "totalMarketCapUsd": 2061291547435.041,
+      "total24hVolumeUsd": 41737381699.97304,
+      "marketCapChangePct24h": -3.664841421826254,
+      "btcDominance": 57.711734602286946,
+      "ethDominance": 9.720006505478858,
       "activeCryptocurrencies": 21188
     },
-    "generated_at": "2026-11-29T00:32:10.964Z"
+    "generated_at": "2026-11-29T03:43:58.516Z"
   }
 }
